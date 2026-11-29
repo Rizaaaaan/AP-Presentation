@@ -272,3 +272,5 @@
 #refs .cols{top:230px;column-gap:70px}
 #refs p{font-size:16.5px;line-height:1.4;margin-bottom:11px;word-break:break-word}
 .facts .f b{min-width:190px;font-size:50px}
+#cover .big{font-size:76px;line-height:1.08}#cover .tl-left,#cover .tl-right{top:340px;width:600px}#cover .tl-left{right:1250px}#cover .tl-right{left:1250px}
+#cover .big{font-size:66px;white-space:nowrap}#cover .tl-left,#cover .tl-right{top:380px;width:660px}
