@@ -262,3 +262,13 @@
 #cover .topline img{width:34px;opacity:.9}
 #cover .topline i{width:40px;height:1px;background:rgba(143,176,122,.5)}
 #cover .credits{position:absolute;left:0;right:0;bottom:56px;justify-content:center;gap:110px;border-top:none;padding-top:0;text-align:center}
+
+/* sourcing and extra lines */
+.ct{font-style:normal;font-size:.72em;opacity:.65;white-space:nowrap}
+.psrc{position:absolute;right:0;bottom:-30px;font:400 15px var(--sans);opacity:.6}
+#question .aim{position:absolute;left:0;right:0;top:640px;text-align:center;font:500 19px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mint)}
+#role .proj{margin-top:30px;font:400 23px/1.45 var(--sans);color:var(--muted)}
+#role .proj b{color:var(--forest);font-weight:600}
+#refs .cols{top:230px;column-gap:70px}
+#refs p{font-size:16.5px;line-height:1.4;margin-bottom:11px;word-break:break-word}
+.facts .f b{min-width:190px;font-size:50px}
